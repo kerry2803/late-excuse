@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""The Funniest One-Line Excuse for Being Late (make.fun), R2 resubmit.
+"""The Funniest One-Line Excuse for Being Late (make.fun), final resubmit.
 
-Writes exactly one line (98 characters) to /output/entry.txt.
+Writes exactly one line (107 characters) to /output/entry.txt.
 """
 import os
 
 ENTRY = (
-    "The elevator stopped at all 14 floors, politely, like it was "
-    "introducing me to the whole building."
+    "My toddler dropped my work badge in the toilet at 7:45 and flushed "
+    "proudly. Security let me in out of pity."
 )
 
 

@@ -4,8 +4,8 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010/kerry2803/late-excuse/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
 [![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010/kerry2803/late-excuse/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
 
-The funniest one-line excuse for being late: the elevator stopped at all
-14 floors, politely, like it was introducing me to the whole building.
+The funniest one-line excuse for being late: a toddler flushed the work
+badge at 7:45, and security let me in out of pity.
 
 ## Run it
 
@@ -13,7 +13,7 @@ The funniest one-line excuse for being late: the elevator stopped at all
 python3 main.py
 ```
 
-`main.py` writes exactly one line (116 characters, UTF-8, no trailing
+`main.py` writes exactly one line (107 characters, UTF-8, no trailing
 newline) to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
 ---
